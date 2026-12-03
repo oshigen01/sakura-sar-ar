@@ -1,0 +1,250 @@
+{
+ "labels": [
+  {
+   "name": "昭和火口",
+   "position": "0.0469m 0.0549m 0.0257m"
+  },
+  {
+   "name": "黒神埋没鳥居",
+   "position": "0.1759m 0.0162m 0.0015m"
+  }
+ ],
+ "exaggeration": 1.5,
+ "fringeCycleCm": 11.9,
+ "analyses": [
+  {
+   "key": "p30_2015-07-06",
+   "date": "2015-07-06",
+   "dateTo": "2015-08-17",
+   "pairLabel": "2015-07-06 〜 2015-08-17",
+   "satellite": "だいち2号（ALOS-2）・南行き・左向き",
+   "colorRangeCm": 5.0,
+   "models": {
+    "disp": {
+     "glb": "models/p30_2015-07-06_disp.glb",
+     "usdz": "models/p30_2015-07-06_disp.usdz"
+    },
+    "fringe": {
+     "glb": "models/p30_2015-07-06_fringe.glb",
+     "usdz": "models/p30_2015-07-06_fringe.usdz"
+    }
+   }
+  },
+  {
+   "key": "p131_2015-07-21",
+   "date": "2015-07-21",
+   "dateTo": "2015-08-18",
+   "pairLabel": "2015-07-21 〜 2015-08-18",
+   "satellite": "だいち2号（ALOS-2）・北行き",
+   "colorRangeCm": 5.0,
+   "models": {
+    "disp": {
+     "glb": "models/p131_2015-07-21_disp.glb",
+     "usdz": "models/p131_2015-07-21_disp.usdz"
+    },
+    "fringe": {
+     "glb": "models/p131_2015-07-21_fringe.glb",
+     "usdz": "models/p131_2015-07-21_fringe.usdz"
+    }
+   }
+  },
+  {
+   "key": "p23_2015-08-10",
+   "date": "2015-08-10",
+   "dateTo": "2015-08-24",
+   "pairLabel": "2015-08-10 〜 2015-08-24",
+   "satellite": "だいち2号（ALOS-2）・南行き",
+   "colorRangeCm": 10.0,
+   "models": {
+    "disp": {
+     "glb": "models/p23_2015-08-10_disp.glb",
+     "usdz": "models/p23_2015-08-10_disp.usdz"
+    },
+    "fringe": {
+     "glb": "models/p23_2015-08-10_fringe.glb",
+     "usdz": "models/p23_2015-08-10_fringe.usdz"
+    }
+   }
+  },
+  {
+   "key": "p30_2015-08-17",
+   "date": "2015-08-17",
+   "dateTo": "2015-08-31",
+   "pairLabel": "2015-08-17 〜 2015-08-31",
+   "satellite": "だいち2号（ALOS-2）・南行き・左向き",
+   "colorRangeCm": 5.0,
+   "models": {
+    "disp": {
+     "glb": "models/p30_2015-08-17_disp.glb",
+     "usdz": "models/p30_2015-08-17_disp.usdz"
+    },
+    "fringe": {
+     "glb": "models/p30_2015-08-17_fringe.glb",
+     "usdz": "models/p30_2015-08-17_fringe.usdz"
+    }
+   }
+  },
+  {
+   "key": "p23_2015-08-24",
+   "date": "2015-08-24",
+   "dateTo": "2016-02-08",
+   "pairLabel": "2015-08-24 〜 2016-02-08",
+   "satellite": "だいち2号（ALOS-2）・南行き",
+   "colorRangeCm": 5.0,
+   "models": {
+    "disp": {
+     "glb": "models/p23_2015-08-24_disp.glb",
+     "usdz": "models/p23_2015-08-24_disp.usdz"
+    },
+    "fringe": {
+     "glb": "models/p23_2015-08-24_fringe.glb",
+     "usdz": "models/p23_2015-08-24_fringe.usdz"
+    }
+   }
+  },
+  {
+   "key": "p131_2022-06-28",
+   "date": "2022-06-28",
+   "dateTo": "2022-07-26",
+   "pairLabel": "2022-06-28 〜 2022-07-26",
+   "satellite": "だいち2号（ALOS-2）・北行き",
+   "colorRangeCm": 5.0,
+   "models": {
+    "disp": {
+     "glb": "models/p131_2022-06-28_disp.glb",
+     "usdz": "models/p131_2022-06-28_disp.usdz"
+    },
+    "fringe": {
+     "glb": "models/p131_2022-06-28_fringe.glb",
+     "usdz": "models/p131_2022-06-28_fringe.usdz"
+    }
+   }
+  },
+  {
+   "key": "p23_2023-06-05",
+   "date": "2023-06-05",
+   "dateTo": "2023-11-06",
+   "pairLabel": "2023-06-05 〜 2023-11-06",
+   "satellite": "だいち2号（ALOS-2）・南行き",
+   "colorRangeCm": 5.0,
+   "models": {
+    "disp": {
+     "glb": "models/p23_2023-06-05_disp.glb",
+     "usdz": "models/p23_2023-06-05_disp.usdz"
+    },
+    "fringe": {
+     "glb": "models/p23_2023-06-05_fringe.glb",
+     "usdz": "models/p23_2023-06-05_fringe.usdz"
+    }
+   }
+  },
+  {
+   "key": "p21_2025-05-09",
+   "date": "2025-05-09",
+   "dateTo": "2025-05-23",
+   "pairLabel": "2025-05-09 〜 2025-05-23",
+   "satellite": "だいち2号（ALOS-2）・南行き",
+   "colorRangeCm": 5.0,
+   "models": {
+    "disp": {
+     "glb": "models/p21_2025-05-09_disp.glb",
+     "usdz": "models/p21_2025-05-09_disp.usdz"
+    },
+    "fringe": {
+     "glb": "models/p21_2025-05-09_fringe.glb",
+     "usdz": "models/p21_2025-05-09_fringe.usdz"
+    }
+   }
+  },
+  {
+   "key": "p132_2025-10-05",
+   "date": "2025-10-05",
+   "dateTo": "2025-11-16",
+   "pairLabel": "2025-10-05 〜 2025-11-16",
+   "satellite": "だいち2号（ALOS-2）・北行き",
+   "colorRangeCm": 5.0,
+   "models": {
+    "disp": {
+     "glb": "models/p132_2025-10-05_disp.glb",
+     "usdz": "models/p132_2025-10-05_disp.usdz"
+    },
+    "fringe": {
+     "glb": "models/p132_2025-10-05_fringe.glb",
+     "usdz": "models/p132_2025-10-05_fringe.usdz"
+    }
+   }
+  },
+  {
+   "key": "p21_2025-10-24",
+   "date": "2025-10-24",
+   "dateTo": "2025-11-21",
+   "pairLabel": "2025-10-24 〜 2025-11-21",
+   "satellite": "だいち2号（ALOS-2）・南行き",
+   "colorRangeCm": 5.0,
+   "models": {
+    "disp": {
+     "glb": "models/p21_2025-10-24_disp.glb",
+     "usdz": "models/p21_2025-10-24_disp.usdz"
+    },
+    "fringe": {
+     "glb": "models/p21_2025-10-24_fringe.glb",
+     "usdz": "models/p21_2025-10-24_fringe.usdz"
+    }
+   }
+  },
+  {
+   "key": "p132_2025-11-16",
+   "date": "2025-11-16",
+   "dateTo": "2025-12-28",
+   "pairLabel": "2025-11-16 〜 2025-12-28",
+   "satellite": "だいち2号（ALOS-2）・北行き",
+   "colorRangeCm": 5.0,
+   "models": {
+    "disp": {
+     "glb": "models/p132_2025-11-16_disp.glb",
+     "usdz": "models/p132_2025-11-16_disp.usdz"
+    },
+    "fringe": {
+     "glb": "models/p132_2025-11-16_fringe.glb",
+     "usdz": "models/p132_2025-11-16_fringe.usdz"
+    }
+   }
+  },
+  {
+   "key": "p21_2025-11-21",
+   "date": "2025-11-21",
+   "dateTo": "2025-12-19",
+   "pairLabel": "2025-11-21 〜 2025-12-19",
+   "satellite": "だいち2号（ALOS-2）・南行き",
+   "colorRangeCm": 5.0,
+   "models": {
+    "disp": {
+     "glb": "models/p21_2025-11-21_disp.glb",
+     "usdz": "models/p21_2025-11-21_disp.usdz"
+    },
+    "fringe": {
+     "glb": "models/p21_2025-11-21_fringe.glb",
+     "usdz": "models/p21_2025-11-21_fringe.usdz"
+    }
+   }
+  },
+  {
+   "key": "p21_2025-12-19",
+   "date": "2025-12-19",
+   "dateTo": "2026-01-16",
+   "pairLabel": "2025-12-19 〜 2026-01-16",
+   "satellite": "だいち2号（ALOS-2）・南行き",
+   "colorRangeCm": 5.0,
+   "models": {
+    "disp": {
+     "glb": "models/p21_2025-12-19_disp.glb",
+     "usdz": "models/p21_2025-12-19_disp.usdz"
+    },
+    "fringe": {
+     "glb": "models/p21_2025-12-19_fringe.glb",
+     "usdz": "models/p21_2025-12-19_fringe.usdz"
+    }
+   }
+  }
+ ]
+}

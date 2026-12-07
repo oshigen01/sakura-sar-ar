@@ -2,14 +2,14 @@
  "labels": [
   {
    "name": "昭和火口",
-   "position": "0.0469m 0.0549m 0.0257m"
+   "position": "0.0469m 0.0412m 0.0257m"
   },
   {
    "name": "黒神埋没鳥居",
-   "position": "0.1759m 0.0162m 0.0015m"
+   "position": "0.1759m 0.0155m 0.0015m"
   }
  ],
- "exaggeration": 1.5,
+ "exaggeration": 1.0,
  "fringeCycleCm": 11.9,
  "analyses": [
   {

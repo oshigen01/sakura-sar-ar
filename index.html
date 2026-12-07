@@ -55,7 +55,7 @@
     <p><b id="pair"></b></p>
     <p id="sat" class="note"></p>
     <div id="legend"></div>
-    <p class="note">色が付いていない場所は、解析の信頼度が低いため表示していません。値は、動いていない場所を基準にした相対的な変化です。高さは<span id="ex"></span>倍に強調しています。</p>
+    <p class="note">色が付いていない場所は、解析の信頼度が低いため表示していません。値は、動いていない場所を基準にした相対的な変化です。<span id="ex"></span></p>
   </section>
 
   <footer>地形：国土地理院 標高タイルを加工して作成／解析結果：Sakura-SAR（だいち2号 PALSAR-2、ISCE2で解析）</footer>
@@ -90,7 +90,9 @@
 
     fetch('models.json').then(r => r.json()).then(data => {
       info = data;
-      document.getElementById('ex').textContent = data.exaggeration;
+      document.getElementById('ex').textContent = data.exaggeration === 1
+        ? '模型は約3万分の1で、高さも横と同じ縮尺（強調なし）です。'
+        : '高さは' + data.exaggeration + '倍に強調しています。';
       data.analyses.forEach((a, i) => {
         const o = document.createElement('option');
         o.value = i;
